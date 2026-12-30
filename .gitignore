@@ -1,20 +1,44 @@
-# 비밀 값
-.env
-.streamlit/secrets.toml
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# 분석 기록(개인정보 포함)
-*.db
-*.db-journal
+# dependencies
+node_modules/
 
-# Python
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-.ruff_cache/
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
 
-# 에디터·OS
-.vscode/
-.idea/
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
 .DS_Store
-Thumbs.db
+*.pem
+
+# local env files
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
