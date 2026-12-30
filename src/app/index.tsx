@@ -1,5 +1,19 @@
-import { Text } from 'react-native';
+import { router, Stack } from 'expo-router';
 
-export default function Index() {
-  return <Text>자기소개서 분석</Text>;
+import { Button } from '@/components/button';
+import { Write } from '@/screens/write';
+
+export default function WriteRoute() {
+  return (
+    <>
+      <Stack.Screen
+        options={{
+          headerRight: () => (
+            <Button label="이전 기록" variant="plain" onPress={() => router.push('/analyses')} />
+          ),
+        }}
+      />
+      <Write />
+    </>
+  );
 }
